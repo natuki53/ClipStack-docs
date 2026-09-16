@@ -5,6 +5,10 @@ macOS向けのクリップボード履歴アプリです。Windows 11 の **Win+
 このリポジトリは **ドキュメント公開用** です。公開ページは以下です。  
 https://natuki53.github.io/ClipRack-docs/
 
+## ダウンロード
+
+ClipRack は Mac App Store で公開しています：<https://apps.apple.com/app/id6757835911>
+
 ## 使い方
 - **表示/非表示**: グローバルホットキー（既定: **⌘⇧V**）
 - **閉じる**: **ESC** / パネル外クリック / フォーカス喪失

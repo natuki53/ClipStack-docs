@@ -51,13 +51,13 @@
       "nav.download": "Get it",
 
       "cta.github": "GitHub",
-      "cta.download": "Download",
+      "cta.download": "Download on the App Store",
 
       "hero.pill.platform": "macOS 13+",
       "hero.title": "Win+V, but for<br />macOS.",
       "hero.lead":
         "Open with <strong>⌘⇧V</strong>, choose with <strong>↑↓</strong>, paste with <strong>Enter/click</strong>. A lightweight clipboard history focused on the “use your history” flow.",
-      "hero.primary": "Get started",
+      "hero.primary": "View on the App Store",
       "hero.meta.history.label": "History limit",
       "hero.meta.history.value": "Up to 100 items (pins kept)",
       "hero.meta.customize.label": "Customize",
@@ -101,9 +101,9 @@
       "how.steps.4.title": "Pin",
       "how.steps.4.text": "Use the <strong>pin icon</strong> on the right to pin items.",
       "how.install.title": "Install (for users)",
-      "how.install.1": "<strong>Download</strong> from Releases",
-      "how.install.2": "Move the app to your <strong>Applications</strong> folder",
-      "how.install.3": "Launch it and follow the permission prompts",
+      "how.install.1": "Download <strong>ClipRack</strong> from the App Store",
+      "how.install.2": "Launch <strong>ClipRack</strong>",
+      "how.install.3": "Follow the prompts to grant the required permissions",
 
       "perm.title": "Accessibility permission",
       "perm.lead": "To <strong>paste automatically</strong>, ClipRack needs Accessibility permission.",
@@ -118,10 +118,10 @@
       "perm.steps.2": "Allow <strong>ClipRack</strong>",
 
       "dl.title": "Get it",
-      "dl.lead": "Download from App Store or TestFlight to try it out.",
-      "dl.releases.title": "How to get it",
-      "dl.releases.text": "Available from App Store or TestFlight",
-      "dl.releases.hint": "Official release will be added later.",
+      "dl.lead": "ClipRack is now officially available on the Mac App Store.",
+      "dl.releases.title": "Mac App Store",
+      "dl.releases.text": "Download on the App Store",
+      "dl.releases.hint": "Requires macOS 13 Ventura or later",
       "support.title": "Support",
       "support.lead": "Find usage guidance, permissions help, troubleshooting, and contact options.",
       "support.link.title": "ClipRack Support",
